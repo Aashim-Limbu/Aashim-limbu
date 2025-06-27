@@ -18,7 +18,7 @@
 - 🌱 I’m currently learning **Blockchain**
 - 💬 Ask me about **React, JavaScript, TypeScript, Next.js, Node, Express**
 - 📫 How to reach me: [LinkedIn](https://www.linkedin.com/in/aashimlimbu)
-- ⚡ **Motivation Quote**: _"Either choose to fight the wind or get blown away by the wind"_
+- ⚡ **Motivation Quote**: _"Get Busy Living or Get Busy dying"_
 
 ---
 
