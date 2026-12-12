@@ -15,7 +15,7 @@
 
 ### 🛠️ About Me
 - 🔭 I’m currently working on **Web 3.0**
-- 🌱 I’m currently learning **Blockchain, Zero Knowledge Proofs and Rust**
+- 🌱 I’m currently learning **Inference Engineering, Zero Knowledge Proofs and Rust**
 - 💬 Ask me about **React, JavaScript, TypeScript, Next.js, Node, Express**
 - 📫 How to reach me: [LinkedIn](https://www.linkedin.com/in/aashimlimbu)
 - ⚡ **Motivation Quote**: _"Get Busy Living or Get Busy dying"_
